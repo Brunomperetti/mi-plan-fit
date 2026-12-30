@@ -1,0 +1,18 @@
+{
+  "name": "Mi Plan Fit",
+  "short_name": "Plan Fit",
+  "description": "Entrenamiento, nutrición y seguimiento personal",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1219",
+  "theme_color": "#0b1219",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
