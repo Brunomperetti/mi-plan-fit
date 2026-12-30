@@ -18,3 +18,6 @@ El repositorio contiene únicamente código. Los registros se almacenan en el na
 ## Uso
 
 No reemplaza indicaciones médicas o nutricionales. El objetivo de calorías es una estimación inicial y requiere ajustes según los resultados.
+
+
+GitHub Pages: volver a ejecutar despliegue tras seleccionar GitHub Actions.
